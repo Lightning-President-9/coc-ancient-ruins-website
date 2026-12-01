@@ -28,11 +28,11 @@
         }
     },
     "leagueTier": {
-        "id": 105000021,
-        "name": "Golem League 21",
+        "id": 105000000,
+        "name": "Unranked",
         "iconUrls": {
-            "small": "https://api-assets.clashofclans.com/leaguetiers/125/WkqDvnK0CXI-Nc0TNTKG_fSuzRYoLRC54HFOdMCxVTI.png",
-            "large": "https://api-assets.clashofclans.com/leaguetiers/326/WkqDvnK0CXI-Nc0TNTKG_fSuzRYoLRC54HFOdMCxVTI.png"
+            "small": "https://api-assets.clashofclans.com/leaguetiers/125/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png",
+            "large": "https://api-assets.clashofclans.com/leaguetiers/326/yyYo5DUFeFBZvmMEQh0ZxvG-1sUOZ_S3kDMB7RllXX0.png"
         }
     },
     "builderBaseLeague": {
@@ -40,8 +40,8 @@
         "name": "Copper League II"
     },
     "currentLeagueSeasonId": 0,
-    "previousLeagueGroupTag": "#8R9YQVC",
-    "previousLeagueSeasonId": 1788152400,
+    "previousLeagueGroupTag": "#0",
+    "previousLeagueSeasonId": 1793595600,
     "achievements": [
         {
             "name": "Bigger Coffers",
@@ -73,10 +73,10 @@
         {
             "name": "Nice and Tidy",
             "stars": 2,
-            "value": 69,
+            "value": 70,
             "target": 500,
             "info": "Remove 500 obstacles (trees, rocks, bushes)",
-            "completionInfo": "Total obstacles removed: 69",
+            "completionInfo": "Total obstacles removed: 70",
             "village": "home"
         },
         {
@@ -163,10 +163,10 @@
         {
             "name": "Unbreakable",
             "stars": 1,
-            "value": 22,
+            "value": 25,
             "target": 250,
             "info": "Successfully defend against 250 attacks",
-            "completionInfo": "Total defenses won: 22",
+            "completionInfo": "Total defenses won: 25",
             "village": "home"
         },
         {
@@ -235,10 +235,10 @@
         {
             "name": "Clan War Wealth",
             "stars": 3,
-            "value": 183289449,
+            "value": 185595722,
             "target": 100000000,
             "info": "Collect 100000000 Gold from the Clan Castle",
-            "completionInfo": "Total Gold collected in Clan War bonuses: 183289449",
+            "completionInfo": "Total Gold collected in Clan War bonuses: 185595722",
             "village": "home"
         },
         {
@@ -361,10 +361,10 @@
         {
             "name": "Well Seasoned",
             "stars": 2,
-            "value": 34335,
+            "value": 35375,
             "target": 50000,
             "info": "Earn 50000 points in Season Challenges",
-            "completionInfo": "Total Season Challenges points: 34335",
+            "completionInfo": "Total Season Challenges points: 35375",
             "village": "home"
         },
         {
@@ -554,128 +554,128 @@
     "troops": [
         {
             "name": "Barbarian",
-            "level": 3,
-            "maxLevel": 13,
+            "level": 4,
+            "maxLevel": 14,
             "village": "home"
         },
         {
             "name": "Archer",
-            "level": 3,
-            "maxLevel": 14,
+            "level": 4,
+            "maxLevel": 15,
             "village": "home"
         },
         {
             "name": "Goblin",
             "level": 7,
-            "maxLevel": 10,
+            "maxLevel": 11,
             "village": "home"
         },
         {
             "name": "Giant",
             "level": 2,
-            "maxLevel": 14,
+            "maxLevel": 15,
             "village": "home"
         },
         {
             "name": "Wall Breaker",
             "level": 2,
-            "maxLevel": 14,
+            "maxLevel": 15,
             "village": "home"
         },
         {
             "name": "Balloon",
             "level": 11,
-            "maxLevel": 13,
+            "maxLevel": 14,
             "village": "home"
         },
         {
             "name": "Wizard",
             "level": 1,
-            "maxLevel": 14,
+            "maxLevel": 15,
             "village": "home"
         },
         {
             "name": "Healer",
             "level": 3,
-            "maxLevel": 11,
+            "maxLevel": 12,
             "village": "home"
         },
         {
             "name": "Dragon",
             "level": 11,
-            "maxLevel": 13,
+            "maxLevel": 14,
             "village": "home"
         },
         {
             "name": "P.E.K.K.A",
             "level": 1,
-            "maxLevel": 13,
+            "maxLevel": 14,
             "village": "home"
         },
         {
             "name": "Minion",
-            "level": 2,
-            "maxLevel": 14,
+            "level": 3,
+            "maxLevel": 15,
             "village": "home"
         },
         {
             "name": "Hog Rider",
             "level": 1,
-            "maxLevel": 15,
+            "maxLevel": 16,
             "village": "home"
         },
         {
             "name": "Valkyrie",
             "level": 4,
-            "maxLevel": 12,
+            "maxLevel": 13,
             "village": "home"
         },
         {
             "name": "Golem",
             "level": 1,
-            "maxLevel": 15,
+            "maxLevel": 16,
             "village": "home"
         },
         {
             "name": "Witch",
-            "level": 1,
-            "maxLevel": 8,
+            "level": 2,
+            "maxLevel": 9,
             "village": "home"
         },
         {
             "name": "Baby Dragon",
             "level": 1,
-            "maxLevel": 12,
+            "maxLevel": 13,
             "village": "home"
         },
         {
             "name": "Miner",
             "level": 1,
-            "maxLevel": 12,
+            "maxLevel": 13,
             "village": "home"
         },
         {
             "name": "Super Barbarian",
             "level": 1,
-            "maxLevel": 9,
+            "maxLevel": 10,
             "village": "home"
         },
         {
             "name": "Super Archer",
             "level": 1,
-            "maxLevel": 10,
+            "maxLevel": 11,
             "village": "home"
         },
         {
             "name": "Super Wall Breaker",
             "level": 1,
-            "maxLevel": 10,
+            "maxLevel": 11,
             "village": "home"
         },
         {
             "name": "Super Giant",
             "level": 1,
-            "maxLevel": 10,
+            "maxLevel": 11,
             "village": "home"
         },
         {
@@ -735,91 +735,97 @@
         {
             "name": "Yeti",
             "level": 2,
-            "maxLevel": 8,
+            "maxLevel": 9,
             "village": "home"
         },
         {
             "name": "Sneaky Goblin",
             "level": 1,
-            "maxLevel": 6,
+            "maxLevel": 7,
             "village": "home"
         },
         {
             "name": "Super Miner",
             "level": 1,
-            "maxLevel": 12,
+            "maxLevel": 13,
             "village": "home"
         },
         {
             "name": "Rocket Balloon",
             "level": 1,
-            "maxLevel": 9,
+            "maxLevel": 10,
             "village": "home"
         },
         {
             "name": "Electro Dragon",
             "level": 2,
-            "maxLevel": 9,
+            "maxLevel": 10,
             "village": "home"
         },
         {
             "name": "Inferno Dragon",
             "level": 1,
-            "maxLevel": 12,
+            "maxLevel": 13,
             "village": "home"
         },
         {
             "name": "Super Valkyrie",
             "level": 1,
-            "maxLevel": 12,
+            "maxLevel": 13,
+            "village": "home"
+        },
+        {
+            "name": "Dragon Rider",
+            "level": 1,
+            "maxLevel": 7,
             "village": "home"
         },
         {
             "name": "Super Witch",
             "level": 1,
-            "maxLevel": 8,
+            "maxLevel": 9,
             "village": "home"
         },
         {
             "name": "Ice Hound",
             "level": 1,
-            "maxLevel": 8,
+            "maxLevel": 9,
             "village": "home"
         },
         {
             "name": "Super Bowler",
             "level": 1,
-            "maxLevel": 10,
+            "maxLevel": 11,
             "village": "home"
         },
         {
             "name": "Super Dragon",
             "level": 1,
-            "maxLevel": 11,
+            "maxLevel": 12,
             "village": "home"
         },
         {
             "name": "Super Wizard",
             "level": 1,
-            "maxLevel": 10,
+            "maxLevel": 11,
             "village": "home"
         },
         {
             "name": "Super Minion",
             "level": 1,
-            "maxLevel": 11,
+            "maxLevel": 12,
             "village": "home"
         },
         {
             "name": "Super Hog Rider",
             "level": 1,
-            "maxLevel": 12,
+            "maxLevel": 13,
             "village": "home"
         },
         {
             "name": "Super Yeti",
             "level": 1,
-            "maxLevel": 8,
+            "maxLevel": 9,
             "village": "home"
         },
         {
@@ -847,6 +853,12 @@
             "village": "home"
         },
         {
+            "name": "Poison Lizard",
+            "level": 1,
+            "maxLevel": 15,
+            "village": "home"
+        },
+        {
             "name": "Diggy",
             "level": 1,
             "maxLevel": 15,
@@ -862,8 +874,8 @@
     "heroes": [
         {
             "name": "Barbarian King",
-            "level": 5,
-            "maxLevel": 110,
+            "level": 9,
+            "maxLevel": 115,
             "equipment": [
                 {
                     "name": "Vampstache",
@@ -882,8 +894,8 @@
         },
         {
             "name": "Archer Queen",
-            "level": 15,
-            "maxLevel": 110,
+            "level": 30,
+            "maxLevel": 115,
             "equipment": [
                 {
                     "name": "Healer Puppet",
@@ -902,8 +914,8 @@
         },
         {
             "name": "Grand Warden",
-            "level": 8,
-            "maxLevel": 85,
+            "level": 11,
+            "maxLevel": 90,
             "equipment": [
                 {
                     "name": "Life Gem",
@@ -928,8 +940,8 @@
         },
         {
             "name": "Royal Champion",
-            "level": 15,
-            "maxLevel": 55,
+            "level": 19,
+            "maxLevel": 60,
             "equipment": [
                 {
                     "name": "Seeking Shield",
@@ -948,8 +960,8 @@
         },
         {
             "name": "Minion Prince",
-            "level": 3,
-            "maxLevel": 95,
+            "level": 5,
+            "maxLevel": 100,
             "equipment": [
                 {
                     "name": "Metal Pants",
@@ -968,8 +980,8 @@
         },
         {
             "name": "Dragon Duke",
-            "level": 10,
-            "maxLevel": 25,
+            "level": 11,
+            "maxLevel": 30,
             "equipment": [
                 {
                     "name": "Flame Blower",
@@ -1154,19 +1166,19 @@
     "spells": [
         {
             "name": "Lightning Spell",
-            "level": 9,
-            "maxLevel": 13,
+            "level": 10,
+            "maxLevel": 14,
             "village": "home"
         },
         {
             "name": "Healing Spell",
-            "level": 1,
-            "maxLevel": 12,
+            "level": 2,
+            "maxLevel": 13,
             "village": "home"
         },
         {
             "name": "Rage Spell",
-            "level": 4,
+            "level": 6,
             "maxLevel": 7,
             "village": "home"
         },
@@ -1178,14 +1190,20 @@
         },
         {
             "name": "Freeze Spell",
-            "level": 1,
+            "level": 2,
             "maxLevel": 8,
             "village": "home"
         },
         {
             "name": "Poison Spell",
+            "level": 3,
+            "maxLevel": 13,
+            "village": "home"
+        },
+        {
+            "name": "Earthquake Spell",
             "level": 2,
-            "maxLevel": 12,
+            "maxLevel": 8,
             "village": "home"
         },
         {

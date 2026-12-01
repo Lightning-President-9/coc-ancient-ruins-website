@@ -3,20 +3,20 @@
     "name": "kindstonge17",
     "townHallLevel": 15,
     "townHallWeaponLevel": 1,
-    "expLevel": 185,
-    "trophies": 135,
+    "expLevel": 188,
+    "trophies": 26,
     "bestTrophies": 3279,
-    "warStars": 686,
-    "attackWins": 0,
+    "warStars": 724,
+    "attackWins": 1,
     "defenseWins": 1,
     "builderHallLevel": 10,
-    "builderBaseTrophies": 4288,
-    "bestBuilderBaseTrophies": 4346,
+    "builderBaseTrophies": 4337,
+    "bestBuilderBaseTrophies": 4351,
     "role": "admin",
     "warPreference": "in",
-    "donations": 353,
-    "donationsReceived": 365,
-    "clanCapitalContributions": 2833410,
+    "donations": 0,
+    "donationsReceived": 0,
+    "clanCapitalContributions": 2868410,
     "clan": {
         "tag": "#2PP0P22CQ",
         "name": "Ancient Ruins",
@@ -37,21 +37,21 @@
         }
     },
     "leagueTier": {
-        "id": 105000022,
-        "name": "P.E.K.K.A League 22",
+        "id": 105000024,
+        "name": "P.E.K.K.A League 24",
         "iconUrls": {
-            "small": "https://api-assets.clashofclans.com/leaguetiers/125/iTWXPUUFQy0uEb7NDpMTyzGMFOJvlC4SLAqlHYgC8do.png",
-            "large": "https://api-assets.clashofclans.com/leaguetiers/326/iTWXPUUFQy0uEb7NDpMTyzGMFOJvlC4SLAqlHYgC8do.png"
+            "small": "https://api-assets.clashofclans.com/leaguetiers/125/vxV7LI0votsz0_n-8lW-Lag96D5HwKsEgEk_7247zC4.png",
+            "large": "https://api-assets.clashofclans.com/leaguetiers/326/vxV7LI0votsz0_n-8lW-Lag96D5HwKsEgEk_7247zC4.png"
         }
     },
     "builderBaseLeague": {
         "id": 44000031,
         "name": "Titanium League I"
     },
-    "currentLeagueGroupTag": "#90GR2VJ",
-    "currentLeagueSeasonId": 1792990800,
-    "previousLeagueGroupTag": "#8VGRYCR",
-    "previousLeagueSeasonId": 1792386000,
+    "currentLeagueGroupTag": "#99QJ2LQ",
+    "currentLeagueSeasonId": 1796014800,
+    "previousLeagueGroupTag": "#990YQUU",
+    "previousLeagueSeasonId": 1795410000,
     "achievements": [
         {
             "name": "Bigger Coffers",
@@ -83,10 +83,10 @@
         {
             "name": "Nice and Tidy",
             "stars": 3,
-            "value": 6360,
+            "value": 6461,
             "target": 500,
             "info": "Remove 500 obstacles (trees, rocks, bushes)",
-            "completionInfo": "Total obstacles removed: 6360",
+            "completionInfo": "Total obstacles removed: 6461",
             "village": "home"
         },
         {
@@ -101,19 +101,19 @@
         {
             "name": "Gold Grab",
             "stars": 3,
-            "value": 850913926,
+            "value": 901073695,
             "target": 100000000,
             "info": "Steal 100000000 Gold",
-            "completionInfo": "Total Gold looted: 850913926",
+            "completionInfo": "Total Gold looted: 901073695",
             "village": "home"
         },
         {
             "name": "Elixir Escapade",
             "stars": 3,
-            "value": 912152455,
+            "value": 967163192,
             "target": 100000000,
             "info": "Steal 100000000 elixir",
-            "completionInfo": "Total Elixir looted: 912152455",
+            "completionInfo": "Total Elixir looted: 967163192",
             "village": "home"
         },
         {
@@ -137,73 +137,73 @@
         {
             "name": "Wall Buster",
             "stars": 3,
-            "value": 29853,
+            "value": 31085,
             "target": 2000,
             "info": "Destroy 2000 Walls in Multiplayer battles",
-            "completionInfo": "Total Walls destroyed: 29853",
+            "completionInfo": "Total Walls destroyed: 31085",
             "village": "home"
         },
         {
             "name": "Humiliator",
             "stars": 2,
-            "value": 1169,
+            "value": 1210,
             "target": 2000,
             "info": "Destroy 2000 Town Halls in Multiplayer battles",
-            "completionInfo": "Total Town Halls destroyed: 1169",
+            "completionInfo": "Total Town Halls destroyed: 1210",
             "village": "home"
         },
         {
             "name": "Union Buster",
             "stars": 3,
-            "value": 6618,
+            "value": 6834,
             "target": 2500,
             "info": "Destroy 2500 Builder's Huts in Multiplayer battles",
-            "completionInfo": "Total Builder's Huts destroyed: 6618",
+            "completionInfo": "Total Builder's Huts destroyed: 6834",
             "village": "home"
         },
         {
             "name": "Conqueror",
             "stars": 2,
-            "value": 1613,
+            "value": 1662,
             "target": 5000,
             "info": "Win 5000 Multiplayer battles",
-            "completionInfo": "Total multiplayer battles won: 1613",
+            "completionInfo": "Total multiplayer battles won: 1662",
             "village": "home"
         },
         {
             "name": "Unbreakable",
             "stars": 2,
-            "value": 380,
+            "value": 395,
             "target": 500,
             "info": "Successfully defend against 500 attacks",
-            "completionInfo": "Total defenses won: 380",
+            "completionInfo": "Total defenses won: 395",
             "village": "home"
         },
         {
             "name": "Friend in Need",
             "stars": 2,
-            "value": 22819,
+            "value": 22969,
             "target": 25000,
             "info": "Donate 25000 capacity worth of reinforcements to Clanmates",
-            "completionInfo": "Total capacity donated: 22819",
+            "completionInfo": "Total capacity donated: 22969",
             "village": "home"
         },
         {
             "name": "Mortar Mauler",
             "stars": 3,
-            "value": 5439,
+            "value": 5622,
             "target": 5000,
             "info": "Destroy 5000 Mortars in Multiplayer battles",
-            "completionInfo": "Total Mortars destroyed: 5439",
+            "completionInfo": "Total Mortars destroyed: 5622",
             "village": "home"
         },
         {
             "name": "Heroic Heist",
             "stars": 3,
-            "value": 8991010,
+            "value": 9456450,
             "target": 1000000,
             "info": "Steal 1000000 Dark Elixir",
-            "completionInfo": "Total Dark Elixir looted: 8991010",
+            "completionInfo": "Total Dark Elixir looted: 9456450",
             "village": "home"
         },
         {
@@ -218,55 +218,55 @@
         {
             "name": "X-Bow Exterminator",
             "stars": 3,
-            "value": 4415,
+            "value": 4593,
             "target": 2500,
             "info": "Destroy 2500 X-Bows in Multiplayer battles",
-            "completionInfo": "Total X-Bows destroyed: 4415",
+            "completionInfo": "Total X-Bows destroyed: 4593",
             "village": "home"
         },
         {
             "name": "Firefighter",
             "stars": 2,
-            "value": 2754,
+            "value": 2885,
             "target": 5000,
             "info": "Destroy 5000 Inferno Towers in Multiplayer battles",
-            "completionInfo": "Total Inferno Towers destroyed: 2754",
+            "completionInfo": "Total Inferno Towers destroyed: 2885",
             "village": "home"
         },
         {
             "name": "War Hero",
             "stars": 2,
-            "value": 686,
+            "value": 724,
             "target": 1000,
             "info": "Score 1000 Stars for your clan in Clan War battles",
-            "completionInfo": "Total Stars scored for clan in Clan War battles: 686",
+            "completionInfo": "Total Stars scored for clan in Clan War battles: 724",
             "village": "home"
         },
         {
             "name": "Clan War Wealth",
             "stars": 3,
-            "value": 892914549,
+            "value": 926639332,
             "target": 100000000,
             "info": "Collect 100000000 Gold from the Clan Castle",
-            "completionInfo": "Total Gold collected in Clan War bonuses: 892914549",
+            "completionInfo": "Total Gold collected in Clan War bonuses: 926639332",
             "village": "home"
         },
         {
             "name": "Anti-Artillery",
             "stars": 2,
-            "value": 952,
+            "value": 997,
             "target": 2000,
             "info": "Destroy 2000 Eagle or Inferno Artilleries in Multiplayer battles",
-            "completionInfo": "Total Eagle or Inferno Artilleries destroyed: 952",
+            "completionInfo": "Total Eagle or Inferno Artilleries destroyed: 997",
             "village": "home"
         },
         {
             "name": "Sharing is caring",
             "stars": 1,
-            "value": 1102,
+            "value": 1110,
             "target": 2000,
             "info": "Donate 2000 Spell storage capacity worth of Spells",
-            "completionInfo": "Total Spell capacity donated: 1102",
+            "completionInfo": "Total Spell capacity donated: 1110",
             "village": "home"
         },
         {
@@ -299,19 +299,19 @@
         {
             "name": "Un-Build It",
             "stars": 2,
-            "value": 1646,
+            "value": 1666,
             "target": 2000,
             "info": "Destroy 2000 Builder Halls in Builder Battles",
-            "completionInfo": "Total Builder Halls destroyed: 1646",
+            "completionInfo": "Total Builder Halls destroyed: 1666",
             "village": "builderBase"
         },
         {
             "name": "Champion Builder",
             "stars": 3,
-            "value": 4346,
+            "value": 4351,
             "target": 3000,
             "info": "Achieve a total of 3000 trophies in Builder Battles",
-            "completionInfo": "Builder Trophy record: 4346",
+            "completionInfo": "Builder Trophy record: 4351",
             "village": "builderBase"
         },
         {
@@ -335,10 +335,10 @@
         {
             "name": "Games Champion",
             "stars": 3,
-            "value": 150700,
+            "value": 155000,
             "target": 100000,
             "info": "Earn 100000 points in Clan Games",
-            "completionInfo": "Total Clan Games points: 150700",
+            "completionInfo": "Total Clan Games points: 155000",
             "village": "home"
         },
         {
@@ -353,10 +353,10 @@
         {
             "name": "War League Legend",
             "stars": 3,
-            "value": 308,
+            "value": 327,
             "target": 250,
             "info": "Score 250 Stars for your clan in War League battles",
-            "completionInfo": "Total Stars scored for clan in War League battles: 308",
+            "completionInfo": "Total Stars scored for clan in War League battles: 327",
             "village": "home"
         },
         {
@@ -371,91 +371,91 @@
         {
             "name": "Well Seasoned",
             "stars": 3,
-            "value": 194920,
+            "value": 199340,
             "target": 50000,
             "info": "Earn 50000 points in Season Challenges",
-            "completionInfo": "Total Season Challenges points: 194920",
+            "completionInfo": "Total Season Challenges points: 199340",
             "village": "home"
         },
         {
             "name": "Shattered and Scattered",
             "stars": 2,
-            "value": 1143,
+            "value": 1231,
             "target": 4000,
             "info": "Destroy 4000 Scattershots in Multiplayer battles",
-            "completionInfo": "Total Scattershots destroyed: 1143",
+            "completionInfo": "Total Scattershots destroyed: 1231",
             "village": "home"
         },
         {
             "name": "Not So Easy This Time",
             "stars": 2,
-            "value": 729,
+            "value": 770,
             "target": 2000,
             "info": "Destroy 2000 weaponized Town Halls in Multiplayer battles",
-            "completionInfo": "Weaponized Town Halls destroyed: 729",
+            "completionInfo": "Weaponized Town Halls destroyed: 770",
             "village": "home"
         },
         {
             "name": "Bust This!",
             "stars": 2,
-            "value": 1102,
+            "value": 1276,
             "target": 2500,
             "info": "Destroy 2500 weaponized Builder's Huts in Multiplayer battles",
-            "completionInfo": "Total weaponized Builder's Huts destroyed: 1102",
+            "completionInfo": "Total weaponized Builder's Huts destroyed: 1276",
             "village": "home"
         },
         {
             "name": "Superb Work",
             "stars": 1,
-            "value": 27,
+            "value": 28,
             "target": 100,
             "info": "Boost a Super Troop 100 times",
-            "completionInfo": "Total times Super Troops boosted: 27",
+            "completionInfo": "Total times Super Troops boosted: 28",
             "village": "home"
         },
         {
             "name": "Siege Sharer",
             "stars": 1,
-            "value": 112,
+            "value": 115,
             "target": 1000,
             "info": "Donate 1000 Siege Machines",
-            "completionInfo": "Total Siege Machines donated: 112",
+            "completionInfo": "Total Siege Machines donated: 115",
             "village": "home"
         },
         {
             "name": "Aggressive Capitalism",
             "stars": 3,
-            "value": 2267641,
+            "value": 2330526,
             "target": 1000000,
             "info": "Loot 1000000 Capital Gold during Raid attacks",
-            "completionInfo": "Total Capital Gold looted: 2267641",
+            "completionInfo": "Total Capital Gold looted: 2330526",
             "village": "clanCapital"
         },
         {
             "name": "Most Valuable Clanmate",
             "stars": 3,
-            "value": 2833410,
+            "value": 2868410,
             "target": 2000000,
             "info": "Contribute 2000000 Capital Gold to upgrades in the Clan Capital",
-            "completionInfo": "Total Capital Gold contributed: 2833410",
+            "completionInfo": "Total Capital Gold contributed: 2868410",
             "village": "clanCapital"
         },
         {
             "name": "Counterspell",
             "stars": 1,
-            "value": 122,
+            "value": 179,
             "target": 400,
             "info": "Destroy 400 Spell Towers in Multiplayer Battles",
-            "completionInfo": "Total Spell Towers Destroyed: 122",
+            "completionInfo": "Total Spell Towers Destroyed: 179",
             "village": "home"
         },
         {
             "name": "Monolith Masher",
             "stars": 1,
-            "value": 62,
+            "value": 87,
             "target": 200,
             "info": "Destroy 200 Monoliths in Multiplayer Battles",
-            "completionInfo": "Total Monoliths Destroyed: 62",
+            "completionInfo": "Total Monoliths Destroyed: 87",
             "village": "home"
         },
         {
@@ -479,61 +479,61 @@
         {
             "name": "Multi-Archer Tower Terminator",
             "stars": 0,
-            "value": 11,
+            "value": 23,
             "target": 50,
             "info": "Destroy 50 Multi-Archer Towers in Multiplayer Battles",
-            "completionInfo": "Total Multi-Archer Towers Destroyed: 11",
+            "completionInfo": "Total Multi-Archer Towers Destroyed: 23",
             "village": "home"
         },
         {
             "name": "Ricochet Cannon Crusher",
             "stars": 0,
-            "value": 11,
+            "value": 28,
             "target": 50,
             "info": "Destroy 50 Ricochet Cannons in Multiplayer Battles",
-            "completionInfo": "Total Ricochet Cannons Destroyed: 11",
+            "completionInfo": "Total Ricochet Cannons Destroyed: 28",
             "village": "home"
         },
         {
             "name": "Firespitter Finisher",
             "stars": 0,
-            "value": 0,
+            "value": 6,
             "target": 40,
             "info": "Destroy 40 Firespitters in Multiplayer Battles",
-            "completionInfo": "Total Firespitters Destroyed: 0",
+            "completionInfo": "Total Firespitters Destroyed: 6",
             "village": "home"
         },
         {
             "name": "Multi-Gear Tower Trampler",
             "stars": 0,
-            "value": 0,
+            "value": 2,
             "target": 20,
             "info": "Destroy 20 Multi-Gear Towers in Multiplayer Battles",
-            "completionInfo": "Total Multi-Gear Towers Destroyed: 0",
+            "completionInfo": "Total Multi-Gear Towers Destroyed: 2",
             "village": "home"
         },
         {
             "name": "Crafting Connoisseur",
             "stars": 2,
-            "value": 27,
+            "value": 33,
             "target": 75,
             "info": "Upgrade Crafted Defenses 75 times",
-            "completionInfo": "Total Crafted Defense upgrades: 27",
+            "completionInfo": "Total Crafted Defense upgrades: 33",
             "village": "home"
         },
         {
             "name": "Crafter’s Nightmare",
             "stars": 1,
-            "value": 83,
+            "value": 124,
             "target": 200,
             "info": "Destroy 200 Crafted Defenses in Multiplayer Battles",
-            "completionInfo": "Total Crafted Defenses Destroyed: 83",
+            "completionInfo": "Total Crafted Defenses Destroyed: 124",
             "village": "home"
         },
         {
             "name": "League Follower",
             "stars": 3,
-            "value": 22,
+            "value": 24,
             "target": 12,
             "info": "Reach League Wizard 12",
             "completionInfo": null,
@@ -590,139 +590,139 @@
         {
             "name": "Barbarian",
             "level": 10,
-            "maxLevel": 13,
+            "maxLevel": 14,
             "village": "home"
         },
         {
             "name": "Archer",
             "level": 10,
-            "maxLevel": 14,
+            "maxLevel": 15,
             "village": "home"
         },
         {
             "name": "Goblin",
             "level": 8,
-            "maxLevel": 10,
+            "maxLevel": 11,
             "village": "home"
         },
         {
             "name": "Giant",
             "level": 10,
-            "maxLevel": 14,
+            "maxLevel": 15,
             "village": "home"
         },
         {
             "name": "Wall Breaker",
             "level": 10,
-            "maxLevel": 14,
+            "maxLevel": 15,
             "village": "home"
         },
         {
             "name": "Balloon",
             "level": 10,
-            "maxLevel": 13,
+            "maxLevel": 14,
             "village": "home"
         },
         {
             "name": "Wizard",
             "level": 10,
-            "maxLevel": 14,
+            "maxLevel": 15,
             "village": "home"
         },
         {
             "name": "Healer",
             "level": 7,
-            "maxLevel": 11,
+            "maxLevel": 12,
             "village": "home"
         },
         {
             "name": "Dragon",
             "level": 9,
-            "maxLevel": 13,
+            "maxLevel": 14,
             "village": "home"
         },
         {
             "name": "P.E.K.K.A",
             "level": 9,
-            "maxLevel": 13,
+            "maxLevel": 14,
             "village": "home"
         },
         {
             "name": "Minion",
             "level": 10,
-            "maxLevel": 14,
+            "maxLevel": 15,
             "village": "home"
         },
         {
             "name": "Hog Rider",
             "level": 11,
-            "maxLevel": 15,
+            "maxLevel": 16,
             "village": "home"
         },
         {
             "name": "Valkyrie",
             "level": 8,
-            "maxLevel": 12,
+            "maxLevel": 13,
             "village": "home"
         },
         {
             "name": "Golem",
             "level": 7,
-            "maxLevel": 15,
+            "maxLevel": 16,
             "village": "home"
         },
         {
             "name": "Witch",
             "level": 5,
-            "maxLevel": 8,
+            "maxLevel": 9,
             "village": "home"
         },
         {
             "name": "Lava Hound",
             "level": 4,
-            "maxLevel": 8,
+            "maxLevel": 9,
             "village": "home"
         },
         {
             "name": "Bowler",
             "level": 5,
-            "maxLevel": 10,
+            "maxLevel": 11,
             "village": "home"
         },
         {
             "name": "Baby Dragon",
             "level": 8,
-            "maxLevel": 12,
+            "maxLevel": 13,
             "village": "home"
         },
         {
             "name": "Miner",
             "level": 8,
-            "maxLevel": 12,
+            "maxLevel": 13,
             "village": "home"
         },
         {
             "name": "Super Barbarian",
             "level": 1,
-            "maxLevel": 9,
+            "maxLevel": 10,
             "village": "home"
         },
         {
             "name": "Super Archer",
             "level": 1,
-            "maxLevel": 10,
+            "maxLevel": 11,
             "village": "home"
         },
         {
             "name": "Super Wall Breaker",
             "level": 1,
-            "maxLevel": 10,
+            "maxLevel": 11,
             "village": "home"
         },
         {
             "name": "Super Giant",
             "level": 1,
-            "maxLevel": 10,
+            "maxLevel": 11,
             "village": "home"
         },
         {
@@ -800,25 +800,25 @@
         {
             "name": "Yeti",
             "level": 4,
-            "maxLevel": 8,
+            "maxLevel": 9,
             "village": "home"
         },
         {
             "name": "Sneaky Goblin",
             "level": 1,
-            "maxLevel": 6,
+            "maxLevel": 7,
             "village": "home"
         },
         {
             "name": "Super Miner",
             "level": 1,
-            "maxLevel": 12,
+            "maxLevel": 13,
             "village": "home"
         },
         {
             "name": "Rocket Balloon",
             "level": 1,
-            "maxLevel": 9,
+            "maxLevel": 10,
             "village": "home"
         },
         {
@@ -830,37 +830,37 @@
         {
             "name": "Electro Dragon",
             "level": 6,
-            "maxLevel": 9,
+            "maxLevel": 10,
             "village": "home"
         },
         {
             "name": "Stone Slammer",
-            "level": 4,
+            "level": 5,
             "maxLevel": 6,
             "village": "home"
         },
         {
             "name": "Inferno Dragon",
             "level": 1,
-            "maxLevel": 12,
+            "maxLevel": 13,
             "village": "home"
         },
         {
             "name": "Super Valkyrie",
             "level": 1,
-            "maxLevel": 12,
+            "maxLevel": 13,
             "village": "home"
         },
         {
             "name": "Dragon Rider",
             "level": 2,
-            "maxLevel": 6,
+            "maxLevel": 7,
             "village": "home"
         },
         {
             "name": "Super Witch",
             "level": 1,
-            "maxLevel": 8,
+            "maxLevel": 9,
             "village": "home"
         },
         {
@@ -878,37 +878,37 @@
         {
             "name": "Ice Hound",
             "level": 1,
-            "maxLevel": 8,
+            "maxLevel": 9,
             "village": "home"
         },
         {
             "name": "Super Bowler",
             "level": 1,
-            "maxLevel": 10,
+            "maxLevel": 11,
             "village": "home"
         },
         {
             "name": "Super Dragon",
             "level": 1,
-            "maxLevel": 11,
+            "maxLevel": 12,
             "village": "home"
         },
         {
             "name": "Headhunter",
             "level": 3,
-            "maxLevel": 4,
+            "maxLevel": 5,
             "village": "home"
         },
         {
             "name": "Super Wizard",
             "level": 1,
-            "maxLevel": 10,
+            "maxLevel": 11,
             "village": "home"
         },
         {
             "name": "Super Minion",
             "level": 1,
-            "maxLevel": 11,
+            "maxLevel": 12,
             "village": "home"
         },
         {
@@ -920,13 +920,19 @@
         {
             "name": "Flame Flinger",
             "level": 3,
-            "maxLevel": 5,
+            "maxLevel": 6,
+            "village": "home"
+        },
+        {
+            "name": "Battle Drill",
+            "level": 2,
+            "maxLevel": 6,
             "village": "home"
         },
         {
             "name": "Electro Titan",
             "level": 1,
-            "maxLevel": 5,
+            "maxLevel": 6,
             "village": "home"
         },
         {
@@ -938,7 +944,7 @@
         {
             "name": "Super Hog Rider",
             "level": 1,
-            "maxLevel": 12,
+            "maxLevel": 13,
             "village": "home"
         },
         {
@@ -948,26 +954,38 @@
             "village": "builderBase"
         },
         {
+            "name": "Root Rider",
+            "level": 1,
+            "maxLevel": 5,
+            "village": "home"
+        },
+        {
             "name": "Druid",
             "level": 2,
-            "maxLevel": 6,
+            "maxLevel": 7,
             "village": "home"
         },
         {
             "name": "Super Yeti",
             "level": 1,
-            "maxLevel": 8,
+            "maxLevel": 9,
+            "village": "home"
+        },
+        {
+            "name": "Furnace",
+            "level": 1,
+            "maxLevel": 4,
             "village": "home"
         },
         {
             "name": "L.A.S.S.I",
-            "level": 10,
+            "level": 11,
             "maxLevel": 15,
             "village": "home"
         },
         {
             "name": "Mighty Yak",
-            "level": 10,
+            "level": 11,
             "maxLevel": 15,
             "village": "home"
         },
@@ -981,6 +999,12 @@
             "name": "Unicorn",
             "level": 10,
             "maxLevel": 15,
+            "village": "home"
+        },
+        {
+            "name": "Phoenix",
+            "level": 1,
+            "maxLevel": 10,
             "village": "home"
         },
         {
@@ -1006,7 +1030,7 @@
         {
             "name": "Barbarian King",
             "level": 90,
-            "maxLevel": 110,
+            "maxLevel": 115,
             "equipment": [
                 {
                     "name": "Spiky Ball",
@@ -1016,7 +1040,7 @@
                 },
                 {
                     "name": "Snake Bracelet",
-                    "level": 20,
+                    "level": 23,
                     "maxLevel": 27,
                     "village": "home"
                 }
@@ -1025,8 +1049,8 @@
         },
         {
             "name": "Archer Queen",
-            "level": 85,
-            "maxLevel": 110,
+            "level": 90,
+            "maxLevel": 115,
             "equipment": [
                 {
                     "name": "Action Figure",
@@ -1046,7 +1070,7 @@
         {
             "name": "Grand Warden",
             "level": 65,
-            "maxLevel": 85,
+            "maxLevel": 90,
             "equipment": [
                 {
                     "name": "Fireball",
@@ -1072,7 +1096,7 @@
         {
             "name": "Royal Champion",
             "level": 30,
-            "maxLevel": 55,
+            "maxLevel": 60,
             "equipment": [
                 {
                     "name": "Hog Rider Puppet",
@@ -1097,8 +1121,8 @@
         },
         {
             "name": "Minion Prince",
-            "level": 60,
-            "maxLevel": 95,
+            "level": 64,
+            "maxLevel": 100,
             "equipment": [
                 {
                     "name": "Metal Pants",
@@ -1117,12 +1141,12 @@
         },
         {
             "name": "Dragon Duke",
-            "level": 1,
-            "maxLevel": 25,
+            "level": 4,
+            "maxLevel": 30,
             "equipment": [
                 {
                     "name": "Flame Blower",
-                    "level": 11,
+                    "level": 17,
                     "maxLevel": 18,
                     "village": "home"
                 },
@@ -1163,7 +1187,7 @@
         },
         {
             "name": "Snake Bracelet",
-            "level": 20,
+            "level": 23,
             "maxLevel": 27,
             "village": "home"
         },
@@ -1200,6 +1224,12 @@
         {
             "name": "Frost Flake",
             "level": 14,
+            "maxLevel": 27,
+            "village": "home"
+        },
+        {
+            "name": "Stick Horse",
+            "level": 1,
             "maxLevel": 27,
             "village": "home"
         },
@@ -1331,7 +1361,7 @@
         },
         {
             "name": "Flame Blower",
-            "level": 11,
+            "level": 17,
             "maxLevel": 18,
             "village": "home"
         },
@@ -1346,13 +1376,13 @@
         {
             "name": "Lightning Spell",
             "level": 9,
-            "maxLevel": 13,
+            "maxLevel": 14,
             "village": "home"
         },
         {
             "name": "Healing Spell",
             "level": 8,
-            "maxLevel": 12,
+            "maxLevel": 13,
             "village": "home"
         },
         {
@@ -1376,7 +1406,7 @@
         {
             "name": "Poison Spell",
             "level": 6,
-            "maxLevel": 12,
+            "maxLevel": 13,
             "village": "home"
         },
         {
@@ -1388,7 +1418,7 @@
         {
             "name": "Haste Spell",
             "level": 5,
-            "maxLevel": 7,
+            "maxLevel": 8,
             "village": "home"
         },
         {
@@ -1406,7 +1436,7 @@
         {
             "name": "Bat Spell",
             "level": 4,
-            "maxLevel": 8,
+            "maxLevel": 9,
             "village": "home"
         },
         {
@@ -1429,7 +1459,7 @@
         },
         {
             "name": "Revive Spell",
-            "level": 1,
+            "level": 2,
             "maxLevel": 5,
             "village": "home"
         },
@@ -1437,6 +1467,12 @@
             "name": "Ice Block Spell",
             "level": 1,
             "maxLevel": 6,
+            "village": "home"
+        },
+        {
+            "name": "Angry Spell",
+            "level": 1,
+            "maxLevel": 4,
             "village": "home"
         }
     ]
